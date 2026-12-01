@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Solar Calculator hilft bei Planung, Berechnung und Prüfung von Photovoltaikanlagen.">
+  <title>Solar Calculator</title>
+  <style>
+    :root {
+      --navy: #0b2e4f;
+      --blue: #1d65a6;
+      --orange: #f59e0b;
+      --pale: #f2f7fb;
+      --text: #1f2937;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background: var(--pale);
+      line-height: 1.65;
+    }
+    main { width: min(960px, calc(100% - 32px)); margin: 0 auto; }
+    .hero {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 36px;
+      align-items: center;
+      min-height: 540px;
+      padding: 56px 0;
+    }
+    .hero img {
+      width: 180px;
+      height: 180px;
+      border-radius: 42px;
+      box-shadow: 0 18px 45px rgba(11, 46, 79, .18);
+    }
+    h1 { color: var(--navy); font-size: clamp(42px, 8vw, 72px); line-height: 1.05; margin: 0 0 18px; }
+    h2 { color: var(--navy); }
+    .lead { font-size: clamp(18px, 3vw, 23px); max-width: 650px; }
+    .button {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 13px 20px;
+      border-radius: 10px;
+      background: var(--orange);
+      color: #1f2937;
+      font-weight: 800;
+      text-decoration: none;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin: 0 0 40px;
+    }
+    .feature {
+      background: white;
+      border-top: 4px solid var(--blue);
+      border-radius: 12px;
+      padding: 22px;
+      box-shadow: 0 8px 25px rgba(11, 46, 79, .07);
+    }
+    .feature h3 { margin-top: 0; color: var(--navy); }
+    footer {
+      border-top: 1px solid #d9e4ed;
+      background: white;
+      padding: 24px 16px;
+      text-align: center;
+    }
+    footer a { color: var(--blue); margin: 0 8px; }
+    @media (max-width: 700px) {
+      .hero { grid-template-columns: 1fr; text-align: center; min-height: auto; }
+      .hero img { margin: 0 auto; width: 150px; height: 150px; }
+      .features { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <img src="assets/app-icon.png" alt="Icon von Solar Calculator">
+      <div>
+        <h1>Solar Calculator</h1>
+        <p class="lead">Planen und prüfen Sie Photovoltaikanlagen mit Berechnungen für Solarmodule, Strings, Wechselrichter, Ertrag, Speicher und Eigenverbrauch.</p>
+        <a class="button" href="https://play.google.com/store/apps/details?id=com.alexf.solarcalculator">Bei Google Play ansehen</a>
+      </div>
+    </section>
+
+    <section class="features" aria-label="App-Funktionen">
+      <article class="feature">
+        <h3>Anlagenplanung</h3>
+        <p>Modulspannungen, Stringparameter, MPPT-Konfiguration und Wechselrichter-Kompatibilität berechnen und vergleichen.</p>
+      </article>
+      <article class="feature">
+        <h3>Ertrag und Wirtschaftlichkeit</h3>
+        <p>Ertragsschätzung, Amortisation, Batteriespeicher und Eigenverbrauch für private und technische Anwendungen.</p>
+      </article>
+      <article class="feature">
+        <h3>Dokumentation</h3>
+        <p>Anmeldechecklisten, PDF-Exporte, Inbetriebnahmeprotokoll und lokale Speicherung Ihrer Konfigurationen.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <a href="privacy.html">Datenschutzerklärung</a>
+    <a href="impressum.html">Impressum</a>
+    <a href="mailto:solarcalculator@gmx.de">Support</a>
+  </footer>
+</body>
+</html>
